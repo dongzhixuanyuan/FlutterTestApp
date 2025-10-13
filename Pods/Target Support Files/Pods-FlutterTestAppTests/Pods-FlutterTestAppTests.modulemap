@@ -1,0 +1,6 @@
+framework module Pods_FlutterTestAppTests {
+  umbrella header "Pods-FlutterTestAppTests-umbrella.h"
+
+  export *
+  module * { export * }
+}

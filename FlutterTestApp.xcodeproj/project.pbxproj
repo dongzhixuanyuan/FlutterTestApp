@@ -1,0 +1,719 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		456571910A020FA4B64F87CD /* Pods_FlutterTestApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C5B9A961504EE6525F3DCCD2 /* Pods_FlutterTestApp.framework */; };
+		4F2D2BECD017EFBA293CF7A3 /* Pods_FlutterTestApp_FlutterTestAppUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 30FDA14BE8C2D42E0D4615D1 /* Pods_FlutterTestApp_FlutterTestAppUITests.framework */; };
+		77BD19EEF59B796E6310A3C4 /* Pods_FlutterTestAppTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C2FB3B6072DF0E1A7DB61C0B /* Pods_FlutterTestAppTests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		08CC455C2E9CAE2000001044 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 08CC453D2E9CAE1F00001044 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 08CC45442E9CAE1F00001044;
+			remoteInfo = FlutterTestApp;
+		};
+		08CC45662E9CAE2000001044 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 08CC453D2E9CAE1F00001044 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 08CC45442E9CAE1F00001044;
+			remoteInfo = FlutterTestApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		08CC45452E9CAE1F00001044 /* FlutterTestApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlutterTestApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		08CC455B2E9CAE2000001044 /* FlutterTestAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FlutterTestAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		08CC45652E9CAE2000001044 /* FlutterTestAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FlutterTestAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		219AE629836CA4205B1A451C /* Pods-FlutterTestApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FlutterTestApp.release.xcconfig"; path = "Target Support Files/Pods-FlutterTestApp/Pods-FlutterTestApp.release.xcconfig"; sourceTree = "<group>"; };
+		30FDA14BE8C2D42E0D4615D1 /* Pods_FlutterTestApp_FlutterTestAppUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FlutterTestApp_FlutterTestAppUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		35AE714585D68FB5C82B6806 /* Pods-FlutterTestApp-FlutterTestAppUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FlutterTestApp-FlutterTestAppUITests.debug.xcconfig"; path = "Target Support Files/Pods-FlutterTestApp-FlutterTestAppUITests/Pods-FlutterTestApp-FlutterTestAppUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		61E0FD96D994A684864F66DB /* Pods-FlutterTestApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FlutterTestApp.debug.xcconfig"; path = "Target Support Files/Pods-FlutterTestApp/Pods-FlutterTestApp.debug.xcconfig"; sourceTree = "<group>"; };
+		8237A4D851A315D46985200E /* Pods-FlutterTestApp-FlutterTestAppUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FlutterTestApp-FlutterTestAppUITests.release.xcconfig"; path = "Target Support Files/Pods-FlutterTestApp-FlutterTestAppUITests/Pods-FlutterTestApp-FlutterTestAppUITests.release.xcconfig"; sourceTree = "<group>"; };
+		C11DDD830E777C014EBB0576 /* Pods-FlutterTestAppTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FlutterTestAppTests.debug.xcconfig"; path = "Target Support Files/Pods-FlutterTestAppTests/Pods-FlutterTestAppTests.debug.xcconfig"; sourceTree = "<group>"; };
+		C2FB3B6072DF0E1A7DB61C0B /* Pods_FlutterTestAppTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FlutterTestAppTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C5B9A961504EE6525F3DCCD2 /* Pods_FlutterTestApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FlutterTestApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6860B119727D07DF9CF6579 /* Pods-FlutterTestAppTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FlutterTestAppTests.release.xcconfig"; path = "Target Support Files/Pods-FlutterTestAppTests/Pods-FlutterTestAppTests.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		08CC456D2E9CAE2100001044 /* Exceptions for "FlutterTestApp" folder in "FlutterTestApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 08CC45442E9CAE1F00001044 /* FlutterTestApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		08CC45472E9CAE1F00001044 /* FlutterTestApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				08CC456D2E9CAE2100001044 /* Exceptions for "FlutterTestApp" folder in "FlutterTestApp" target */,
+			);
+			path = FlutterTestApp;
+			sourceTree = "<group>";
+		};
+		08CC455E2E9CAE2000001044 /* FlutterTestAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = FlutterTestAppTests;
+			sourceTree = "<group>";
+		};
+		08CC45682E9CAE2100001044 /* FlutterTestAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = FlutterTestAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		08CC45422E9CAE1F00001044 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				456571910A020FA4B64F87CD /* Pods_FlutterTestApp.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08CC45582E9CAE2000001044 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				77BD19EEF59B796E6310A3C4 /* Pods_FlutterTestAppTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08CC45622E9CAE2000001044 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F2D2BECD017EFBA293CF7A3 /* Pods_FlutterTestApp_FlutterTestAppUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		08CC453C2E9CAE1F00001044 = {
+			isa = PBXGroup;
+			children = (
+				08CC45472E9CAE1F00001044 /* FlutterTestApp */,
+				08CC455E2E9CAE2000001044 /* FlutterTestAppTests */,
+				08CC45682E9CAE2100001044 /* FlutterTestAppUITests */,
+				08CC45462E9CAE1F00001044 /* Products */,
+				5E2DD5E60E9EA76497A6B554 /* Pods */,
+				C7EB72A0C523E6B3A5D09581 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		08CC45462E9CAE1F00001044 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				08CC45452E9CAE1F00001044 /* FlutterTestApp.app */,
+				08CC455B2E9CAE2000001044 /* FlutterTestAppTests.xctest */,
+				08CC45652E9CAE2000001044 /* FlutterTestAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5E2DD5E60E9EA76497A6B554 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				61E0FD96D994A684864F66DB /* Pods-FlutterTestApp.debug.xcconfig */,
+				219AE629836CA4205B1A451C /* Pods-FlutterTestApp.release.xcconfig */,
+				35AE714585D68FB5C82B6806 /* Pods-FlutterTestApp-FlutterTestAppUITests.debug.xcconfig */,
+				8237A4D851A315D46985200E /* Pods-FlutterTestApp-FlutterTestAppUITests.release.xcconfig */,
+				C11DDD830E777C014EBB0576 /* Pods-FlutterTestAppTests.debug.xcconfig */,
+				F6860B119727D07DF9CF6579 /* Pods-FlutterTestAppTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		C7EB72A0C523E6B3A5D09581 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C5B9A961504EE6525F3DCCD2 /* Pods_FlutterTestApp.framework */,
+				30FDA14BE8C2D42E0D4615D1 /* Pods_FlutterTestApp_FlutterTestAppUITests.framework */,
+				C2FB3B6072DF0E1A7DB61C0B /* Pods_FlutterTestAppTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		08CC45442E9CAE1F00001044 /* FlutterTestApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 08CC456E2E9CAE2100001044 /* Build configuration list for PBXNativeTarget "FlutterTestApp" */;
+			buildPhases = (
+				4AE59628B9B7ECE563A800DA /* [CP] Check Pods Manifest.lock */,
+				F285605A98D0C4A6AF4E9C7C /* [CP-User] Run Flutter Build flutter_module Script */,
+				08CC45412E9CAE1F00001044 /* Sources */,
+				08CC45422E9CAE1F00001044 /* Frameworks */,
+				08CC45432E9CAE1F00001044 /* Resources */,
+				5A10670ED6D4362AA56F52F5 /* [CP-User] Embed Flutter Build flutter_module Script */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				08CC45472E9CAE1F00001044 /* FlutterTestApp */,
+			);
+			name = FlutterTestApp;
+			productName = FlutterTestApp;
+			productReference = 08CC45452E9CAE1F00001044 /* FlutterTestApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		08CC455A2E9CAE2000001044 /* FlutterTestAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 08CC45732E9CAE2100001044 /* Build configuration list for PBXNativeTarget "FlutterTestAppTests" */;
+			buildPhases = (
+				AD2C94E17D4E82D4EB5CFDE7 /* [CP] Check Pods Manifest.lock */,
+				08CC45572E9CAE2000001044 /* Sources */,
+				08CC45582E9CAE2000001044 /* Frameworks */,
+				08CC45592E9CAE2000001044 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				08CC455D2E9CAE2000001044 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				08CC455E2E9CAE2000001044 /* FlutterTestAppTests */,
+			);
+			name = FlutterTestAppTests;
+			productName = FlutterTestAppTests;
+			productReference = 08CC455B2E9CAE2000001044 /* FlutterTestAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		08CC45642E9CAE2000001044 /* FlutterTestAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 08CC45762E9CAE2100001044 /* Build configuration list for PBXNativeTarget "FlutterTestAppUITests" */;
+			buildPhases = (
+				9F06A84A028BCA56E16ED73B /* [CP] Check Pods Manifest.lock */,
+				08CC45612E9CAE2000001044 /* Sources */,
+				08CC45622E9CAE2000001044 /* Frameworks */,
+				08CC45632E9CAE2000001044 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				08CC45672E9CAE2000001044 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				08CC45682E9CAE2100001044 /* FlutterTestAppUITests */,
+			);
+			name = FlutterTestAppUITests;
+			productName = FlutterTestAppUITests;
+			productReference = 08CC45652E9CAE2000001044 /* FlutterTestAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		08CC453D2E9CAE1F00001044 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					08CC45442E9CAE1F00001044 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					08CC455A2E9CAE2000001044 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 08CC45442E9CAE1F00001044;
+					};
+					08CC45642E9CAE2000001044 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 08CC45442E9CAE1F00001044;
+					};
+				};
+			};
+			buildConfigurationList = 08CC45402E9CAE1F00001044 /* Build configuration list for PBXProject "FlutterTestApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 08CC453C2E9CAE1F00001044;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 08CC45462E9CAE1F00001044 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				08CC45442E9CAE1F00001044 /* FlutterTestApp */,
+				08CC455A2E9CAE2000001044 /* FlutterTestAppTests */,
+				08CC45642E9CAE2000001044 /* FlutterTestAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		08CC45432E9CAE1F00001044 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08CC45592E9CAE2000001044 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08CC45632E9CAE2000001044 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		4AE59628B9B7ECE563A800DA /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FlutterTestApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		5A10670ED6D4362AA56F52F5 /* [CP-User] Embed Flutter Build flutter_module Script */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "[CP-User] Embed Flutter Build flutter_module Script";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nset -u\nsource \"${SRCROOT}/flutter_module/.ios/Flutter/flutter_export_environment.sh\"\nexport VERBOSE_SCRIPT_LOGGING=1 && \"$FLUTTER_ROOT\"/packages/flutter_tools/bin/xcode_backend.sh embed_and_thin";
+		};
+		9F06A84A028BCA56E16ED73B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FlutterTestApp-FlutterTestAppUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		AD2C94E17D4E82D4EB5CFDE7 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FlutterTestAppTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F285605A98D0C4A6AF4E9C7C /* [CP-User] Run Flutter Build flutter_module Script */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "[CP-User] Run Flutter Build flutter_module Script";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nset -u\nsource \"${SRCROOT}/flutter_module/.ios/Flutter/flutter_export_environment.sh\"\nexport VERBOSE_SCRIPT_LOGGING=1 && \"$FLUTTER_ROOT\"/packages/flutter_tools/bin/xcode_backend.sh build";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		08CC45412E9CAE1F00001044 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08CC45572E9CAE2000001044 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08CC45612E9CAE2000001044 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		08CC455D2E9CAE2000001044 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 08CC45442E9CAE1F00001044 /* FlutterTestApp */;
+			targetProxy = 08CC455C2E9CAE2000001044 /* PBXContainerItemProxy */;
+		};
+		08CC45672E9CAE2000001044 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 08CC45442E9CAE1F00001044 /* FlutterTestApp */;
+			targetProxy = 08CC45662E9CAE2000001044 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		08CC456F2E9CAE2100001044 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 61E0FD96D994A684864F66DB /* Pods-FlutterTestApp.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HUW3H8NBU9;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FlutterTestApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.justtest.flutter.FlutterTestApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		08CC45702E9CAE2100001044 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 219AE629836CA4205B1A451C /* Pods-FlutterTestApp.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HUW3H8NBU9;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FlutterTestApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.justtest.flutter.FlutterTestApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		08CC45712E9CAE2100001044 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		08CC45722E9CAE2100001044 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		08CC45742E9CAE2100001044 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C11DDD830E777C014EBB0576 /* Pods-FlutterTestAppTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HUW3H8NBU9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.justtest.flutter.FlutterTestAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FlutterTestApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FlutterTestApp";
+			};
+			name = Debug;
+		};
+		08CC45752E9CAE2100001044 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F6860B119727D07DF9CF6579 /* Pods-FlutterTestAppTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HUW3H8NBU9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.justtest.flutter.FlutterTestAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FlutterTestApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FlutterTestApp";
+			};
+			name = Release;
+		};
+		08CC45772E9CAE2100001044 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 35AE714585D68FB5C82B6806 /* Pods-FlutterTestApp-FlutterTestAppUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HUW3H8NBU9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.justtest.flutter.FlutterTestAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FlutterTestApp;
+			};
+			name = Debug;
+		};
+		08CC45782E9CAE2100001044 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8237A4D851A315D46985200E /* Pods-FlutterTestApp-FlutterTestAppUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HUW3H8NBU9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.justtest.flutter.FlutterTestAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FlutterTestApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		08CC45402E9CAE1F00001044 /* Build configuration list for PBXProject "FlutterTestApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08CC45712E9CAE2100001044 /* Debug */,
+				08CC45722E9CAE2100001044 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		08CC456E2E9CAE2100001044 /* Build configuration list for PBXNativeTarget "FlutterTestApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08CC456F2E9CAE2100001044 /* Debug */,
+				08CC45702E9CAE2100001044 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		08CC45732E9CAE2100001044 /* Build configuration list for PBXNativeTarget "FlutterTestAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08CC45742E9CAE2100001044 /* Debug */,
+				08CC45752E9CAE2100001044 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		08CC45762E9CAE2100001044 /* Build configuration list for PBXNativeTarget "FlutterTestAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08CC45772E9CAE2100001044 /* Debug */,
+				08CC45782E9CAE2100001044 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 08CC453D2E9CAE1F00001044 /* Project object */;
+}
