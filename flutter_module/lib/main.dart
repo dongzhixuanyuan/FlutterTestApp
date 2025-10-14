@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 void main() => runApp(const MyApp());
 
@@ -21,7 +22,7 @@ class MyApp extends StatelessWidget {
         // counter didn't reset back to zero; the application is not restarted.
         primarySwatch: Colors.blue,
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: const MyHomePage(title: 'Flutter Demo Home Page TEst'),
     );
   }
 }
@@ -46,6 +47,8 @@ class MyHomePage extends StatefulWidget {
 
 class _MyHomePageState extends State<MyHomePage> {
   int _counter = 0;
+  late MethodChannel methodChannel = MethodChannel("com.flutter_to_native");
+  late BasicMessageChannel<String> basicMessageChannel = BasicMessageChannel<String>("com.flutter_to_native_basic", StringCodec());
 
   void _incrementCounter() {
     setState(() {
@@ -56,6 +59,38 @@ class _MyHomePageState extends State<MyHomePage> {
       // called again, and so nothing would appear to happen.
       _counter++;
     });
+  }
+
+  @override
+  void initState() {
+    // TODO: implement initState
+    super.initState();
+    methodChannel.setMethodCallHandler((call) async {
+      if (call.method == "setCounter") {
+        int counter = call.arguments["counter"];
+        setState(() {
+          _counter = counter;
+        });
+      }
+    });
+    basicMessageChannel.setMessageHandler((message) async {
+      if (message != null) {
+        print("receive message from native : $message");
+        return "hello from flutter";
+      }
+      return "hello from flutter";
+    });
+  }
+
+ Future<String?> sendStringMessage(String message) async {
+   try {
+     final String? reply = await basicMessageChannel.send(message);
+     print("原生响应： $reply");
+     return reply;
+   } on PlatformException catch (e) {
+     print("send message error : $e");
+     return "error";
+   }
   }
 
   @override
@@ -92,11 +127,27 @@ class _MyHomePageState extends State<MyHomePage> {
           // horizontal).
           mainAxisAlignment: MainAxisAlignment.center,
           children: <Widget>[
-            const Text('You have pushed the button this many times:'),
+            const Text('You have pushed the 我们 this so world many times:'),
             Text(
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,
             ),
+            ElevatedButton(onPressed: (){
+              methodChannel.invokeMethod("setNativeCount",{"count":"0"}).then(
+                (value) { 
+                  print("invoke success");
+                  if (value != null && value is Map) {
+                    (value as Map).forEach((key, value) {
+                      print("key = $key , value = $value");
+                    });
+                  }
+                },
+                onError: (e) => print("invoke error $e")
+              );
+            }, child: const Text("click me")),
+            ElevatedButton(onPressed: (){
+              sendStringMessage("hello from flutter");
+            }, child: const Text("send message to native")),
           ],
         ),
       ),

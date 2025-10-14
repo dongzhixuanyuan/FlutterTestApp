@@ -184,3 +184,5 @@ logs/
 *~
 *.bak
 *.backup
+.fvm/
+.fvmrc

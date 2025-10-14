@@ -1,4 +1,36 @@
-include: package:flutter_lints/flutter.yaml
 
 # Additional information about this file can be found at
 # https://dart.dev/guides/language/analysis-options
+# 继承 Flutter 推荐的 lint 规则
+include: package:flutter_lints/flutter.yaml
+
+# 或者手动配置特定规则
+analyzer:
+  strong-mode:
+    implicit-casts: false
+    implicit-dynamic: false
+
+linter:
+  rules:
+    # 错误预防
+    - always_declare_return_types
+    - always_require_non_null_named_parameters
+    - annotate_overrides
+    - avoid_init_to_null
+    - avoid_return_types_on_setters
+    
+    # 代码风格
+    - camel_case_types
+    - constant_identifier_names
+    - library_names
+    - library_prefixes
+    - non_constant_identifier_names
+    - prefer_final_fields
+    
+    # Dart 推荐规则
+    - empty_constructor_bodies
+    - prefer_is_empty
+    - prefer_is_not_empty
+    
+    # 可以禁用某些规则
+    - avoid_print: false
