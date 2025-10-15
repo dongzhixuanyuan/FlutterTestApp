@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'renderCustomBox.dart';
 
-void main() => runApp(const MyApp());
+// void main() => runApp(const MyApp());
+void main() => runApp(const MyGenerateRouterApp());
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -22,7 +24,60 @@ class MyApp extends StatelessWidget {
         // counter didn't reset back to zero; the application is not restarted.
         primarySwatch: Colors.blue,
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page TEst'),
+      initialRoute: '/',
+      routes: {
+        '/': (context) =>
+            const MyHomePage(title: 'Flutter Demo Home Page TEst'),
+        '/second': (context) => const SecondPage(),
+      },
+    );
+  }
+}
+
+class MyGenerateRouterApp extends StatelessWidget {
+  const MyGenerateRouterApp({super.key});
+
+  // This widget is the root of your application.
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Flutter Demo',
+      theme: ThemeData(
+        // This is the theme of your application.
+        //
+        // Try running your application with "flutter run". You'll see the
+        // application has a blue toolbar. Then, without quitting the app, try
+        // changing the primarySwatch below to Colors.green and then invoke
+        // "hot reload" (press "r" in the console where you ran "flutter run",
+        // or press Run > Flutter Hot Reload in a Flutter IDE). Notice that the
+        // counter didn't reset back to zero; the application is not restarted.
+        primarySwatch: Colors.blue,
+      ),
+      onGenerateRoute: (RouteSettings settings) {
+        if (settings.name == '/second') {
+          final args = settings.arguments as Map?;
+          return PageRouteBuilder(
+            pageBuilder: (constext, animation, secondaryAnimation) {
+              return const SecondPage();
+            },
+            transitionsBuilder:
+                (context, animation, secondaryAnimation, child) {
+              return FadeTransition(
+                  opacity:
+                      CurvedAnimation(parent: animation, curve: Curves.easeIn),
+                  child: child);
+            },
+            transitionDuration: const Duration(milliseconds: 350),
+            settings: RouteSettings(
+              arguments: args,
+            ),
+          );
+        }
+        // assert(false, 'Need to implement ${settings.name}');
+        return MaterialPageRoute(
+          builder: (_) => const MyHomePage(title: 'Flutter Demo Home Page'),
+        );
+      },
     );
   }
 }
@@ -47,8 +102,11 @@ class MyHomePage extends StatefulWidget {
 
 class _MyHomePageState extends State<MyHomePage> {
   int _counter = 0;
-  late MethodChannel methodChannel = MethodChannel("com.flutter_to_native");
-  late BasicMessageChannel<String> basicMessageChannel = BasicMessageChannel<String>("com.flutter_to_native_basic", StringCodec());
+  late MethodChannel methodChannel =
+      const MethodChannel("com.flutter_to_native");
+  late BasicMessageChannel<String> basicMessageChannel =
+      const BasicMessageChannel<String>(
+          "com.flutter_to_native_basic", StringCodec());
 
   void _incrementCounter() {
     setState(() {
@@ -63,7 +121,6 @@ class _MyHomePageState extends State<MyHomePage> {
 
   @override
   void initState() {
-    // TODO: implement initState
     super.initState();
     methodChannel.setMethodCallHandler((call) async {
       if (call.method == "setCounter") {
@@ -82,15 +139,15 @@ class _MyHomePageState extends State<MyHomePage> {
     });
   }
 
- Future<String?> sendStringMessage(String message) async {
-   try {
-     final String? reply = await basicMessageChannel.send(message);
-     print("原生响应： $reply");
-     return reply;
-   } on PlatformException catch (e) {
-     print("send message error : $e");
-     return "error";
-   }
+  Future<String?> sendStringMessage(String message) async {
+    try {
+      final String? reply = await basicMessageChannel.send(message);
+      print("原生响应： $reply");
+      return reply;
+    } on PlatformException catch (e) {
+      print("send message error : $e");
+      return "error";
+    }
   }
 
   @override
@@ -132,22 +189,72 @@ class _MyHomePageState extends State<MyHomePage> {
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,
             ),
-            ElevatedButton(onPressed: (){
-              methodChannel.invokeMethod("setNativeCount",{"count":"0"}).then(
-                (value) { 
-                  print("invoke success");
-                  if (value != null && value is Map) {
-                    (value as Map).forEach((key, value) {
-                      print("key = $key , value = $value");
-                    });
-                  }
+
+            // CustomBox 使用示例
+            const SizedBox(height: 20),
+            const Text(
+              'CustomBox 示例:',
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+            ),
+            const SizedBox(height: 10),
+
+            // 基本用法 - 默认蓝色盒子
+            const CustomBox(
+              width: 100,
+              height: 50,
+            ),
+            const SizedBox(height: 10),
+
+            // 自定义颜色
+            const CustomBox(
+              color: Colors.yellow,
+              width: 120,
+              height: 70,
+            ),
+            const SizedBox(height: 10),
+
+            // 绿色盒子
+            const CustomBox(
+              color: Colors.black,
+              width: 200,
+              height: 60,
+            ),
+            const SizedBox(height: 10),
+
+            // 自适应大小的盒子
+            const SizedBox(
+              width: 150,
+              height: 30,
+              child: CustomBox(
+                color: Colors.orange,
+              ),
+            ),
+
+            const SizedBox(height: 20),
+            ElevatedButton(
+                onPressed: () {
+                  methodChannel.invokeMethod(
+                      "setNativeCount", {"count": "0"}).then((value) {
+                    print("invoke success");
+                    if (value != null && value is Map) {
+                      (value).forEach((key, value) {
+                        print("key = $key , value = $value");
+                      });
+                    }
+                  }, onError: (e) => print("invoke error $e"));
                 },
-                onError: (e) => print("invoke error $e")
-              );
-            }, child: const Text("click me")),
-            ElevatedButton(onPressed: (){
-              sendStringMessage("hello from flutter");
-            }, child: const Text("send message to native")),
+                child: const Text("click me")),
+            ElevatedButton(
+                onPressed: () {
+                  sendStringMessage("hello from flutter");
+                },
+                child: const Text("send message to native")),
+            ElevatedButton(
+                onPressed: () {
+                  Navigator.pushNamed(context, '/second',
+                      arguments: {"from": "Init Home holidy"});
+                },
+                child: const Text("go to second page")),
           ],
         ),
       ),
@@ -156,6 +263,39 @@ class _MyHomePageState extends State<MyHomePage> {
         tooltip: 'Increment',
         child: const Icon(Icons.add),
       ), // This trailing comma makes auto-formatting nicer for build methods.
+    );
+  }
+}
+
+class SecondPage extends StatelessWidget {
+  const SecondPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final args = ModalRoute.of(context)?.settings.arguments as Map?;
+    String value = "no data";
+
+    if (args != null && args.containsKey("from")) {
+      // ignore: prefer_typing_uninitialized_variables
+      value = args["from"];
+    }
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Second Page"),
+      ),
+      body: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Center(
+            child: Text("This is second page,comfrom $value"),
+          ),
+          ElevatedButton(
+              onPressed: () {
+                Navigator.pop(context);
+              },
+              child: const Text("close current page"))
+        ],
+      ),
     );
   }
 }
