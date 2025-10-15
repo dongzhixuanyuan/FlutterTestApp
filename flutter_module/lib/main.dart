@@ -4,6 +4,8 @@ import 'package:flutter_module/provider/providerTest.dart';
 import 'package:provider/provider.dart';
 import 'renderCustomBox.dart';
 
+import 'network/ApiClient.dart';
+
 // void main() => runApp(const MyApp());
 void main() => runApp(const MyGenerateRouterApp());
 
@@ -313,7 +315,17 @@ class SecondPage extends StatelessWidget {
               onPressed: () {
                 Navigator.pop(context);
               },
-              child: const Text("close current page"))
+              child: const Text("close current page")),
+          ElevatedButton(onPressed: () {
+            // 网络请求测试
+            final userRepository = UserRepository();
+            userRepository.fetchUsers().then((users) {
+              print(users);
+            }).catchError((error) {
+              print("Error fetching users: $error");
+            });
+          }, child: const Text("请求网络")),
+
         ],
       ),
     );
