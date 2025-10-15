@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_module/provider/providerTest.dart';
+import 'package:provider/provider.dart';
 import 'renderCustomBox.dart';
 
 // void main() => runApp(const MyApp());
@@ -58,7 +60,10 @@ class MyGenerateRouterApp extends StatelessWidget {
           final args = settings.arguments as Map?;
           return PageRouteBuilder(
             pageBuilder: (constext, animation, secondaryAnimation) {
-              return const SecondPage();
+              return MultiProvider(providers: [
+                ChangeNotifierProvider(create: (context) => UserModel()),
+                ChangeNotifierProvider(create: (context) => CounterModel()),
+              ], child: const SecondPage());
             },
             transitionsBuilder:
                 (context, animation, secondaryAnimation, child) {
@@ -279,6 +284,9 @@ class SecondPage extends StatelessWidget {
       // ignore: prefer_typing_uninitialized_variables
       value = args["from"];
     }
+
+    final count = context.watch<CounterModel>().count;
+    final name = context.watch<UserModel>().name;
     return Scaffold(
       appBar: AppBar(
         title: const Text("Second Page"),
@@ -289,6 +297,18 @@ class SecondPage extends StatelessWidget {
           Center(
             child: Text("This is second page,comfrom $value"),
           ),
+          Text("count = $count"),
+          ElevatedButton(
+              onPressed: () {
+                context.read<CounterModel>().increment();
+              },
+              child: const Text("increment")),
+          Text("user name = $name"),
+          ElevatedButton(
+              onPressed: () {
+                context.read<UserModel>().changeName("张三");
+              },
+              child: const Text("modify user name")),
           ElevatedButton(
               onPressed: () {
                 Navigator.pop(context);
