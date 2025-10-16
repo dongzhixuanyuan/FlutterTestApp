@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import 'renderCustomBox.dart';
 
 import 'network/ApiClient.dart';
+import 'notification/EventBus.dart';
 
 // void main() => runApp(const MyApp());
 void main() => runApp(const MyGenerateRouterApp());
@@ -78,6 +79,11 @@ class MyGenerateRouterApp extends StatelessWidget {
             settings: RouteSettings(
               arguments: args,
             ),
+          );
+        } else if (settings.name == '/eventBus') {
+          return MaterialPageRoute(
+            builder: (_) => const EventBusTestPage(),
+            settings: settings,
           );
         }
         // assert(false, 'Need to implement ${settings.name}');
@@ -262,6 +268,11 @@ class _MyHomePageState extends State<MyHomePage> {
                       arguments: {"from": "Init Home holidy"});
                 },
                 child: const Text("go to second page")),
+            ElevatedButton(
+                onPressed: () {
+                  Navigator.pushNamed(context, '/eventBus');
+                },
+                child: const Text("go to EventBus test page")),
           ],
         ),
       ),
@@ -316,16 +327,17 @@ class SecondPage extends StatelessWidget {
                 Navigator.pop(context);
               },
               child: const Text("close current page")),
-          ElevatedButton(onPressed: () {
-            // 网络请求测试
-            final userRepository = UserRepository();
-            userRepository.fetchUsers().then((users) {
-              print(users);
-            }).catchError((error) {
-              print("Error fetching users: $error");
-            });
-          }, child: const Text("请求网络")),
-
+          ElevatedButton(
+              onPressed: () {
+                // 网络请求测试
+                final userRepository = UserRepository();
+                userRepository.fetchUsers().then((users) {
+                  print(users);
+                }).catchError((error) {
+                  print("Error fetching users: $error");
+                });
+              },
+              child: const Text("请求网络")),
         ],
       ),
     );
