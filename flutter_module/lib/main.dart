@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_module/database/databasetestpage.dart';
 import 'package:flutter_module/provider/providerTest.dart';
 import 'package:provider/provider.dart';
 import 'renderCustomBox.dart';
@@ -83,6 +84,11 @@ class MyGenerateRouterApp extends StatelessWidget {
         } else if (settings.name == '/eventBus') {
           return MaterialPageRoute(
             builder: (_) => const EventBusTestPage(),
+            settings: settings,
+          );
+        } else if (settings.name == '/database') {
+          return MaterialPageRoute(
+            builder: (_) => const DatabaseTestPage(),
             settings: settings,
           );
         }
@@ -273,6 +279,11 @@ class _MyHomePageState extends State<MyHomePage> {
                   Navigator.pushNamed(context, '/eventBus');
                 },
                 child: const Text("go to EventBus test page")),
+            ElevatedButton(
+                onPressed: () {
+                  Navigator.pushNamed(context, '/database');
+                },
+                child: const Text("go to Database test page")),
           ],
         ),
       ),

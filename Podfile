@@ -11,8 +11,27 @@ target 'FlutterTestApp' do
 
   # Pods for FlutterTestApp
 
-  # 安装所有Flutter相关的pods
-  install_all_flutter_pods(flutter_application_path)
+  # 手动安装Flutter引擎和插件，排除path_provider_foundation
+  install_flutter_engine_pod(flutter_application_path)
+  install_flutter_application_pod(flutter_application_path)
+  
+  # 自动安装除path_provider_foundation外的所有插件
+  plugins_dir = File.join(flutter_application_path, '.ios', '.symlinks', 'plugins')
+  if Dir.exist?(plugins_dir)
+    Dir.foreach(plugins_dir) do |plugin_name|
+      next if plugin_name == '.' || plugin_name == '..'
+      # 排除path_provider_foundation，使用本地源码版本
+      unless plugin_name == 'path_provider_foundation'
+        pod plugin_name, :path => File.join(plugins_dir, plugin_name, 'darwin')
+      end
+    end
+  end
+  
+  # 手动安装FlutterPluginRegistrant
+  pod 'FlutterPluginRegistrant', :path => File.join(flutter_application_path, '.ios', 'Flutter', 'FlutterPluginRegistrant'), :inhibit_warnings => true
+  
+  # 使用本地源码版本的path_provider_foundation
+  pod 'path_provider_foundation', :path => './path_provider_2.1.5/packages/path_provider/path_provider_foundation/darwin'
 
   target 'FlutterTestAppTests' do
     inherit! :search_paths

@@ -6,6 +6,7 @@
 //
 import UIKit
 import Flutter
+import FlutterPluginRegistrant
 
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
@@ -13,9 +14,15 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     var flutterEngine: FlutterEngine?
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+        print("🚀 AppDelegate: 开始初始化...")
         // 初始化Flutter引擎
         flutterEngine = FlutterEngine(name: "my_flutter_engine")
+        print("🔧 Flutter Engine 创建完成: \(flutterEngine != nil)")
         flutterEngine?.run()
+        
+        GeneratedPluginRegistrant.register(with: flutterEngine!)
+
+        
         return true
     }
 
