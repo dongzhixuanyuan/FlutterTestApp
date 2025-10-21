@@ -33,7 +33,7 @@ dependencies:
   drift: ^2.28.2
   # drift_flutter: ^0.2.7  # 暂时注释掉，避免依赖冲突
   path_provider:
-    path: ../path_provider_2.1.5/packages/path_provider/path_provider
+    path: ../path_provider_foundation_2.4.2/packages/path_provider/path_provider
   sqlite3_flutter_libs: ^0.5.15
 
 dev_dependencies:
