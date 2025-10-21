@@ -10,6 +10,7 @@ target 'FlutterTestApp' do
   use_frameworks!
 
   # Pods for FlutterTestApp
+#  如果pod install过程中出现Sqlite_3找不到的问题，可以先把这行注释放开，进行pod install，然后再注释掉就行
 #  install_all_flutter_pods(flutter_application_path)
 
 
@@ -23,7 +24,7 @@ target 'FlutterTestApp' do
     Dir.foreach(plugins_dir) do |plugin_name|
       next if plugin_name == '.' || plugin_name == '..'
       # 排除path_provider_foundation，使用本地源码版本
-      unless plugin_name == 'path_provider_foundation'
+      unless plugin_name == 'path_provider_foundation' || plugin_name == 'hello_platform' 
         pod plugin_name, :path => File.join(plugins_dir, plugin_name, 'darwin')
       end
     end
@@ -34,6 +35,9 @@ target 'FlutterTestApp' do
   
 #   使用本地源码版本的path_provider_foundation
   pod 'path_provider_foundation', :path => './path_provider_foundation_2.4.2/packages/path_provider/path_provider_foundation/darwin'
+  
+#   Add podspec for local plugin
+  pod 'hello_platform', :path => './hello_platform/ios'
 
   target 'FlutterTestAppTests' do
     inherit! :search_paths

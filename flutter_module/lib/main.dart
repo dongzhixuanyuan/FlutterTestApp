@@ -7,6 +7,7 @@ import 'renderCustomBox.dart';
 
 import 'network/ApiClient.dart';
 import 'notification/EventBus.dart';
+import 'package:hello_platform/hello_platform.dart';
 
 // void main() => runApp(const MyApp());
 void main() => runApp(const MyGenerateRouterApp());
@@ -126,6 +127,7 @@ class _MyHomePageState extends State<MyHomePage> {
   late BasicMessageChannel<String> basicMessageChannel =
       const BasicMessageChannel<String>(
           "com.flutter_to_native_basic", StringCodec());
+  String _platformVersion = "Unknown";
 
   void _incrementCounter() {
     setState(() {
@@ -155,6 +157,12 @@ class _MyHomePageState extends State<MyHomePage> {
         return "hello from flutter";
       }
       return "hello from flutter";
+    });
+
+    HelloPlatform.getPlatformVersion().then((version) {
+      setState(() {
+        _platformVersion = version ?? "Unknown";
+      });
     });
   }
 
@@ -284,6 +292,7 @@ class _MyHomePageState extends State<MyHomePage> {
                   Navigator.pushNamed(context, '/database');
                 },
                 child: const Text("go to Database test page")),
+            Text("Platform Version: $_platformVersion")
           ],
         ),
       ),

@@ -275,6 +275,13 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.3.2"
+  hello_platform:
+    dependency: "direct main"
+    description:
+      path: "../hello_platform"
+      relative: true
+    source: path
+    version: "0.0.1"
   http_multi_server:
     dependency: transitive
     description:

@@ -2,8 +2,11 @@ PODS:
   - Flutter (1.0.0)
   - FlutterPluginRegistrant (0.0.1):
     - Flutter
+    - hello_platform
     - path_provider_foundation
     - sqlite3_flutter_libs
+  - hello_platform (0.0.1):
+    - Flutter
   - path_provider_foundation (0.0.1):
     - Flutter
     - FlutterMacOS
@@ -36,6 +39,7 @@ PODS:
 DEPENDENCIES:
   - Flutter (from `flutter_module/.ios/Flutter`)
   - FlutterPluginRegistrant (from `./flutter_module/.ios/Flutter/FlutterPluginRegistrant`)
+  - hello_platform (from `./hello_platform/ios`)
   - path_provider_foundation (from `./path_provider_foundation_2.4.2/packages/path_provider/path_provider_foundation/darwin`)
   - sqlite3_flutter_libs (from `./flutter_module/.ios/.symlinks/plugins/sqlite3_flutter_libs/darwin`)
 
@@ -48,6 +52,8 @@ EXTERNAL SOURCES:
     :path: flutter_module/.ios/Flutter
   FlutterPluginRegistrant:
     :path: "./flutter_module/.ios/Flutter/FlutterPluginRegistrant"
+  hello_platform:
+    :path: "./hello_platform/ios"
   path_provider_foundation:
     :path: "./path_provider_foundation_2.4.2/packages/path_provider/path_provider_foundation/darwin"
   sqlite3_flutter_libs:
@@ -55,11 +61,12 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
-  FlutterPluginRegistrant: 97f92bfeb8c4393510fcd03e2b894702298a990b
+  FlutterPluginRegistrant: 194dfd9d8865766ab2f3ca28a0d52622db3fd736
+  hello_platform: 415968ca7e66d340a691805c3145508473ce3c22
   path_provider_foundation: 2b6b4c569c0fb62ec74538f866245ac84301af46
   sqlite3: 73513155ec6979715d3904ef53a8d68892d4032b
   sqlite3_flutter_libs: 86f82662868ee26ff3451f73cac9c5fc2a1f57fa
 
-PODFILE CHECKSUM: 992ffe9890d97f828176792bd83a74fd2e3ec487
+PODFILE CHECKSUM: 553bddd317b7ae3973c1c2c3255a20741738e3c6
 
 COCOAPODS: 1.13.0

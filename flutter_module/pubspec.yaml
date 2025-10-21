@@ -35,6 +35,8 @@ dependencies:
   path_provider:
     path: ../path_provider_foundation_2.4.2/packages/path_provider/path_provider
   sqlite3_flutter_libs: ^0.5.15
+  hello_platform:
+    path: ../hello_platform
 
 dev_dependencies:
   flutter_test:
