@@ -20,10 +20,9 @@ void main() {
   });
 
   test('getPlatformVersion', () async {
-    HelloPlatform helloPlatformPlugin = HelloPlatform();
     MockHelloPlatformPlatform fakePlatform = MockHelloPlatformPlatform();
     HelloPlatformPlatform.instance = fakePlatform;
 
-    expect(await helloPlatformPlugin.getPlatformVersion(), '42');
+    expect(await HelloPlatform.getPlatformVersion(), '42');
   });
 }

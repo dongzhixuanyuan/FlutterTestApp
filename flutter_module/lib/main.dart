@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_module/database/databasetestpage.dart';
 import 'package:flutter_module/provider/providerTest.dart';
+import 'package:flutter_module/animation/animation_demo_page.dart';
 import 'package:provider/provider.dart';
 import 'renderCustomBox.dart';
 
@@ -92,6 +93,10 @@ class MyGenerateRouterApp extends StatelessWidget {
             builder: (_) => const DatabaseTestPage(),
             settings: settings,
           );
+        } else if (settings.name == "/animation") {
+          return MaterialPageRoute(
+              builder: (_) => const ScaleAnimationExample(),
+              settings: settings);
         }
         // assert(false, 'Need to implement ${settings.name}');
         return MaterialPageRoute(
@@ -292,7 +297,12 @@ class _MyHomePageState extends State<MyHomePage> {
                   Navigator.pushNamed(context, '/database');
                 },
                 child: const Text("go to Database test page")),
-            Text("Platform Version: $_platformVersion")
+            Text("Platform Version: $_platformVersion"),
+            ElevatedButton(
+                onPressed: () {
+                  Navigator.pushNamed(context, "/animation");
+                },
+                child: const Text('跳转到动画页面'))
           ],
         ),
       ),
