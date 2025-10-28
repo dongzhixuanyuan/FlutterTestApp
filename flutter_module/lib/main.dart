@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_module/database/databasetestpage.dart';
+// import 'package:flutter_module/database/databasetestpage.dart';
 import 'package:flutter_module/provider/providerTest.dart';
 import 'package:flutter_module/animation/animation_demo_page.dart';
 import 'package:provider/provider.dart';
@@ -88,11 +88,11 @@ class MyGenerateRouterApp extends StatelessWidget {
             builder: (_) => const EventBusTestPage(),
             settings: settings,
           );
-        } else if (settings.name == '/database') {
-          return MaterialPageRoute(
-            builder: (_) => const DatabaseTestPage(),
-            settings: settings,
-          );
+        // } else if (settings.name == '/database') {
+        //   return MaterialPageRoute(
+        //     builder: (_) => const DatabaseTestPage(),
+        //     settings: settings,
+        //   );
         } else if (settings.name == "/animation") {
           return MaterialPageRoute(
               builder: (_) => const ScaleAnimationExample(),

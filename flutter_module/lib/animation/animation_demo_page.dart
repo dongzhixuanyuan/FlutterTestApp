@@ -127,8 +127,33 @@ class _ImplicitAnimationExampleState extends State<ScaleAnimationExample> {
   }
 }
 
-class _AnimatedContainerDemoState extends State<ScaleAnimationExample> {
+class _AnimatedContainerDemoState extends State<ScaleAnimationExample>
+    with SingleTickerProviderStateMixin {
   bool _isExpanded = true;
+  late AnimationController _rotationController;
+  late Animation<double> _rotationAnimation;
+
+  @override
+  void initState() {
+    super.initState();
+    _rotationController = AnimationController(
+      vsync: this,
+      duration: const Duration(seconds: 1),
+    );
+    _rotationAnimation = Tween<double>(
+      begin: 0.0,
+      end: 2 * 3.14159, // 360度
+    ).animate(CurvedAnimation(
+      parent: _rotationController,
+      curve: Curves.easeInOut,
+    ));
+  }
+
+  @override
+  void dispose() {
+    _rotationController.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -140,20 +165,36 @@ class _AnimatedContainerDemoState extends State<ScaleAnimationExample> {
             setState(() {
               _isExpanded = !_isExpanded;
             });
+            if (_isExpanded) {
+              _rotationController.reverse();
+            } else {
+              _rotationController.forward();
+            }
           },
           child: AnimatedOpacity(
-            opacity: _isExpanded ? 1.0 : 0.5,
+            opacity: _isExpanded ? 1.0 : 0.2,
             duration: const Duration(seconds: 1),
             curve: Curves.easeInOut,
-            child: AnimatedContainer(
-              width: _isExpanded ? 200 : 100,
-              height: _isExpanded ? 200 : 100,
-              decoration: BoxDecoration(
-                color: _isExpanded ? Colors.blue : Colors.red,
-                borderRadius: BorderRadius.circular(_isExpanded ? 30 : 10),
-              ),
-              duration: const Duration(seconds: 1),
-              curve: Curves.easeInOut, // 可选：添加缓动效果
+            child: AnimatedBuilder(
+              animation: _rotationAnimation,
+              builder: (context, child) {
+                return Transform(
+                  alignment: Alignment.center,
+                  transform: Matrix4.identity()
+                    ..rotateX(_rotationAnimation.value)  // X轴旋转
+                    ..rotateY(_rotationAnimation.value), // Y轴旋转
+                  child: AnimatedContainer(
+                    width: _isExpanded ? 200 : 100,
+                    height: _isExpanded ? 200 : 100,
+                    decoration: BoxDecoration(
+                      color: _isExpanded ? Colors.blue : Colors.red,
+                      borderRadius: BorderRadius.circular(_isExpanded ? 30 : 10),
+                    ),
+                    duration: const Duration(seconds: 1),
+                    curve: Curves.easeInOut, // 可选：添加缓动效果
+                  ),
+                );
+              },
             ),
           ),
         ),

@@ -1,0 +1,52 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/game-netease/.ohos/config/default_.ohos_3fvrRer1_IHiB0WerFZnZgIDzijjNTvVA1mpfHY8DCU=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B22C3C1AA5BC96E5D85214403667CA51288AF2B5B84C13ECCD0E0B0944450B1D6092BEE5A35DCAD",
+          "profile": "/Users/game-netease/.ohos/config/default_.ohos_3fvrRer1_IHiB0WerFZnZgIDzijjNTvVA1mpfHY8DCU=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/game-netease/.ohos/config/default_.ohos_3fvrRer1_IHiB0WerFZnZgIDzijjNTvVA1mpfHY8DCU=.p12",
+          "storePassword": "0000001BEBF7F35A65544DAF3346A0B8BC39F6587A0EDD49A800985FD559B09F66A175265500C4867AEDA6"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "profile"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
