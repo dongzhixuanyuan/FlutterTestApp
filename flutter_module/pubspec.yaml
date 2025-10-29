@@ -30,7 +30,7 @@ dependencies:
   provider: ^6.0.1
   dio: ^4.0.0
   event_bus: ^2.0.1
-  # drift: ^2.28.2
+  # drift: ^2.28.2 //为了验证鸿蒙，把数据库操作相关的暂时屏蔽掉
   # path_provider:
   #   path: ../path_provider_foundation_2.4.2/packages/path_provider/path_provider
   sqlite3_flutter_libs: ^0.5.15

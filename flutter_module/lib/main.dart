@@ -9,6 +9,7 @@ import 'renderCustomBox.dart';
 import 'network/ApiClient.dart';
 import 'notification/EventBus.dart';
 import 'package:hello_platform/hello_platform.dart';
+import 'dart:developer' as developer;
 
 // void main() => runApp(const MyApp());
 void main() => runApp(const MyGenerateRouterApp());
@@ -372,4 +373,5 @@ class SecondPage extends StatelessWidget {
       ),
     );
   }
+
 }
