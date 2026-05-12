@@ -5,12 +5,12 @@
         "name": "default",
         "type": "HarmonyOS",
         "material": {
-          "certpath": "/Users/game-netease/.ohos/config/default_.ohos_3fvrRer1_IHiB0WerFZnZgIDzijjNTvVA1mpfHY8DCU=.cer",
+          "certpath": "/Users/game-liudong/.ohos/config/default_.ohos_3fvrRer1_IHiB0WerFZnZgIDzijjNTvVA1mpfHY8DCU=.cer",
           "keyAlias": "debugKey",
           "keyPassword": "0000001B66DDC706495168A8EEB5173FF2D278DFDF9CD06DDD83E426386E3D4195411F445E2C5707927497",
-          "profile": "/Users/game-netease/.ohos/config/default_.ohos_3fvrRer1_IHiB0WerFZnZgIDzijjNTvVA1mpfHY8DCU=.p7b",
+          "profile": "/Users/game-liudong/.ohos/config/default_.ohos_3fvrRer1_IHiB0WerFZnZgIDzijjNTvVA1mpfHY8DCU=.p7b",
           "signAlg": "SHA256withECDSA",
-          "storeFile": "/Users/game-netease/.ohos/config/default_.ohos_3fvrRer1_IHiB0WerFZnZgIDzijjNTvVA1mpfHY8DCU=.p12",
+          "storeFile": "/Users/game-liudong/.ohos/config/default_.ohos_3fvrRer1_IHiB0WerFZnZgIDzijjNTvVA1mpfHY8DCU=.p12",
           "storePassword": "0000001BE1E860EF5AD1D7962346D7141A6E260DAF4A1CBF514294EE88E90223629CE06C0A816208088291"
         }
       }

@@ -3,7 +3,7 @@
 ## 问题描述
 Xcode编译时出现错误：
 ```
-stat cache file '/Users/game-netease/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos18.0-22A3362-b4fe3bda686a9a0e6cd407092de2270e.sdkstatcache' not found
+stat cache file '/Users/game-liudong/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos18.0-22A3362-b4fe3bda686a9a0e6cd407092de2270e.sdkstatcache' not found
 ```
 
 ## 问题分析
